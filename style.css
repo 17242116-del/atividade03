@@ -1,0 +1,49 @@
+body{
+    background-color: azure;
+}
+
+.form-login{
+    display: flex;
+    justify-content: center;
+    padding: 20px,;
+}
+
+form{
+    align-items: center;
+    justify-items: center;
+    text-align: center;
+    height: 200px;
+    width: 180px;
+    border: 1px black solid ;
+    border-radius: 10px;
+    margin: 300px;
+    padding: 20px;
+    
+
+}
+
+input {
+        display: block;
+        margin-bottom: 10px;
+        padding: 8px;
+        width: 150px;
+        border-radius: 10px;
+        border: 1px #695f5f solid;
+        outline: 0;
+        cursor: pointer;
+
+    }
+
+button{
+        background-color: rgb(31, 193, 221);
+        border: 0;
+        width: 150px;
+        padding: 8px;
+        border-radius: 10px;
+        cursor: pointer;
+        
+}
+
+button:hover{
+    background-color: aqua;
+}
